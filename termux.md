@@ -1,0 +1,8 @@
+- `termux-change-repo` para configurar los repositorios de la app.
+- `termux-setup-storage` para montar el sistema de archivos de Android.
+- `pkg update` y `pkg upgrade` para actualizar los paquetes.
+- `pkg autoclean` para remover los paquetes innecesarios.
+- `sshd` para iniciar el servicio ssh.
+- `pkill sshd` para detener el servicio ssh.
+- `passwd` para agregar o cambiar password.
+- `ssh <IPv4> -p 8022` para conectarse por medio de ssh.

@@ -1,0 +1,7 @@
+- Para listar los dispositivos conectados al equipo: `adb devices`
+- Para conectarse a los dispositivos: `adb shell`
+- Para conectarse a un dispositivo especifico: `adb -s <device> shell`
+- Para transferir de Android a Linux: `adb pull <android_path> <linux_path>`
+- Para transferir de Linux a Android: `adb push <linux_path> <android_path>`
+- Para configurar adb remote (dispositivo conectado): `adb tcpip 5555`
+- Para conectarse a dispositivo remote: `adb connect <device_address>`
