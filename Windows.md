@@ -159,3 +159,17 @@ Reiniciar el servicio de `ssh`
 Restart-Service sshd
 ```
 
+
+# firewall
+
+Para deshabilitar el firewall
+
+```bat
+netsh advfirewall set allprofiles state off
+```
+
+Para habilitar
+
+```bat
+netsh advfirewall set allprofiles state on
+```
