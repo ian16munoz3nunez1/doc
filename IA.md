@@ -30,6 +30,12 @@ Para correr `qwen2.5`
 ollama run qwen2.5-coder:7b
 ```
 
+Para correr un modelo sin que se detenga
+
+```
+ollama run granite4:1b-h-q8_0 --keepalive=-1s
+```
+
 Para lanzar `openclaw`
 
 ```
