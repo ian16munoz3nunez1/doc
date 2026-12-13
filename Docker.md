@@ -148,7 +148,7 @@ si se quiere agregar a otra red, solo se cambia `host` por el nombre de la red d
 
 # Jenkins
 
-![[Jenkins#Setup]]
+![[Jenkins]]
 
 
 # nginx
