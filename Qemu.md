@@ -87,3 +87,46 @@ Una versión corta es
 qemu-system-x86_64 -enable-kvm -cpu host -smp 3 -m 8G -boot c -hda windows10.qcow2 -nic tap,ifname=ta  
 p-win,script=no,downscript=no,model=e1000e -name 'Win10'
 ```
+
+
+# Audio
+
+Para habilitar el driver de audio
+
+```
+-audio driver=pipewire,model=hda
+```
+
+De manera mas explícita
+
+```
+-audiodev pipewire,id=snd0 \
+   -device ich9-intel-hda \
+   -device hda-duplex,audiodev=snd0
+```
+
+Con PulseAudio
+
+```
+-audiodev pa,id=snd0 \
+   -device intel-hda -device hda-duplex,audiodev=snd0
+```
+
+AC97, para sistemas antiguos como Windows XP:
+
+```
+-audiodev pa,id=snd0 -device AC97,audiodev=snd0
+```
+
+virtio-sound (QEMU 8.2+), con invitado Linux reciente:
+
+```
+-audiodev pipewire,id=snd0 -device virtio-sound-pci,audiodev=snd0
+```
+
+Para ver los backends y dispositivos que soporta tu versión:
+
+```
+qemu-system-x86_64 -audiodev help
+qemu-system-x86_64 -device help | grep -i -E "hda|ac97|sound"
+```
