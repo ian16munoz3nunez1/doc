@@ -42,6 +42,7 @@
 - `git diff <commithash1>..<commithash2> -- <path>` devuelve la diferencia que hay con el `<path>` entre el `<commit1>` y el `<commit2>`.
 - `git diff HEAD~# -- <path>` devuelve la diferencia que hay en el `<path>` entre el commit que se encuentra # commits detrás de `HEAD` y el commit actual.
 - `git diff-tree --no-commit-id --name-only -r <HEAD|hash>` para mostrar los archivos con cambios entre los commits.
+- `git diff --staged` para ver el `diff` de git en archivos que ya se encuentra en `stage`
 - `git merge <branchname>` mezcla la rama `<branchname>` con la rama actual.
 - `git cherry-pick <branch/commitHash>` para pasar toda la info de un commit a otra rama.
 - `git revert <commithash>` corrige un error en algún commit y corrige los cambios en el código.
