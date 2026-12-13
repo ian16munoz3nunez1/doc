@@ -12,6 +12,7 @@
 - `git show` para mostrar varios tipos de objetos.
 - `git show --name-only <|hash>` para mostrar solo los nombres de archivos modificados e información del commit.
 - `git show --name-status <|hash>` para mostrar los nombres de archivos modificados y su estado, además de la información del commit.
+- `git show --stat` para ver el estado del commit y las lineas agregadas, modificadas y eliminadas de los archivos.
 - `git add <filename>` agrega al repo el archivo `<filename>` para agregarlo a un commit.
 - `git commit` para hacer un nuevo commit.
 - `git commit -m "<commit>"` se hace un nuevo commit sin abrir el editor por defecto.
@@ -47,6 +48,7 @@
 - `git reset [--hard|--soft] <commithash>` regresa el repo al commit deseado.
 - `git clone <url>` clona un repositorio remoto.
 - `git clone <url> --branch <branchname> --single-branch` clona unicamente la rama deseada con el nombre `<branchname>`.
+- `git clone -b <branchname> --depth 1 <repo_url>` para clonar una sola rama sin historial profundo.
 - `git pull` actualiza el repositorio local si es que el remoto fue modificado.
 - `git remote remove origin` elimina la _url_ a la que apunta _origin_.
 - `git push origin <branchname>` sube al repositorio remoto la rama `<branchname>` o actualiza los cambios en este.
@@ -193,6 +195,10 @@ git commit -m "feat: implementar pantalla de inicio de sesión"
 
 ```shell
 git tag -a v1.0.0 -m "Lanzamiento oficial de la versión 1.0.0"
+```
+Para agregar un tag a un commit ya existente ejecutar
+```bash
+git tag -a vx.y.z <commit_hash> -m "Message"
 ```
 
 3. **Sube tus cambios al servidor remoto:** Push estándar. Sube tu código a GitHub, GitLab o tu servidor local como lo haces normalmente.
