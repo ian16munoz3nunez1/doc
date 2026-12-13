@@ -1,0 +1,243 @@
+{
+  "main": {
+    "id": "cffa575e79a1d8a6",
+    "type": "split",
+    "children": [
+      {
+        "id": "ffd059cf50fb2bc0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f3688066d961b973",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Alpine.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Alpine"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c7fdde55e45d3e17",
+    "type": "split",
+    "children": [
+      {
+        "id": "293cf9d4db1c1f4c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d5f4e6ea399a91c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "288e7cf57c4c862f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "alpine",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "40b8f313dee92c86",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "774e86aecf15df30",
+    "type": "split",
+    "children": [
+      {
+        "id": "b6d435cc29e453a9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c80575338cd9f197",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Qemu.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "7a344d54be9f7bd8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "sistemas_operativos/Windows.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a404337db22d3b91",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "9f23cac9f5a1c8ab",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "1b3e3f5793a1bea6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Qemu.md",
+                "followCursor": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "288e7cf57c4c862f",
+  "lastOpenFiles": [
+    "git.md",
+    "Docker.md",
+    "shell.md",
+    "Qemu.md",
+    "IA.md",
+    "Alpine.md",
+    "Jenkins.md",
+    "Windows.md",
+    "rdp.md",
+    "Debian.md",
+    "wine.md",
+    "samba.md",
+    "ssh.md",
+    "media.md",
+    "mysql.md",
+    "readme.md",
+    "tmux.md",
+    "ftp.md",
+    "3D printing.md",
+    "files/atmega328.pdf",
+    "files/arduinoUno.pdf",
+    "files/pic18f4550.pdf",
+    "files/ecuaciones diferenciales  Dennis-Zill 8a ed.pdf",
+    "files/matrizLed8x8.png",
+    "files/Alma-Alanis_Sistemas-dinamicos.pdf",
+    "files/7segmentos.webp",
+    "files/Electrónica de Potencia, Circuitos, dispositivos y aplicaciones._2da_edicion.pdf",
+    "files/pic16f887.pdf",
+    "files/Formulario_Integrales.pdf",
+    "files/NeumaticaeHidraulica-Creus.pdf",
+    "files/esp8266.webp",
+    "files/Formulario_Laplace.pdf",
+    "files/2n2222.jpg",
+    "files/puenteH.webp",
+    "files/esp32-30pins.webp",
+    "files/esp32-38pins.png",
+    "files/LM7805.jpg",
+    "files/1088AS-8x8-LED-Display-Pinout.jpg",
+    "files/tip122.jpg",
+    "Cálculo.md",
+    "LVM.md",
+    "Kate.md",
+    "KDE Connect.md",
+    "esp32.md",
+    "arduino.md",
+    "python.md"
+  ]
+}
