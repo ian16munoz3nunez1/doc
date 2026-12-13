@@ -82,6 +82,74 @@ rc-service rpcbind start
 rc-service nfs start
 ```
 
+
+# MariaDB
+
+Para instalar ejecutar
+
+```ash
+apk update && apk add mariadb mariadb-client mariadb-openrc
+```
+
+Inicializar la base de datos con
+
+```ash
+mariadb-install-db --user=mysql --datadir=/var/lib/mysql
+```
+
+Configurar servicio con
+
+```ash
+rc-service mariadb start
+rc-update add mariadb default
+```
+
+Proteger la instalación con
+
+```ash
+mariadb-secure-installation
+```
+
+Para crear una base de datos y darle acceso a un usuario
+
+```
+CREATE DATABASE miapp;
+CREATE USER 'usuario'@'%' IDENTIFIED BY 'contraseña_segura';
+GRANT ALL PRIVILEGES ON miapp.* TO 'usuario'@'%';
+FLUSH PRIVILEGES;
+EXIT;
+```
+
+`%` permite conectarse desde cualquier host. Si solo te conectas desde la misma máquina se usa 'localhost'.
+
+## Conexiones remotas
+
+Por defecto, Alpine desactiva la red con skip-networking. Edita /etc/my.cnf.d/mariadb-server.cnf:
+
+```
+[mysqld]
+#skip-networking
+bind-address=0.0.0.0
+port=3306
+```
+
+Después se reinicia el servicio:
+
+```
+rc-service mariadb restart
+```
+ 
+Si se usa firewall (por ejemplo iptables o awall), se abre el puerto 3306, idealmente solo para las IPs que lo necesiten.
+
+Comprobar que funciona
+
+```
+rc-service mariadb status
+netstat -tlnp | grep 3306 # o: ss -tlnp
+mariadb -u usuario -p -h IP_DEL_SERVIDOR miapp
+```
+
+
 # Ollama
 
 1. Ejecutar `apk add ollama` para instalar ollama en el sistema.
