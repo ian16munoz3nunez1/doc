@@ -88,6 +88,7 @@ SystemAccount=false
 - `cat <filename>` para ver el contenido de un archivo.
 - `watch -n 1 "<command>"` para ver la salida de un comando cada segundo.
 - `telnet mapscii.me` para ver un mapa desde terminal.
+- `cat <filename> | xclip -sel clipboard` para copiar el contenido de un archivo desde terminal.
 
 
 # Lista de archivos y directorios
@@ -213,4 +214,6 @@ SystemAccount=false
 - `sudo eject /dev/sr0` para expulsar el CD/DVD
 - `dvd+rw-mediainfo /dev/sr0` para ver la información de un DVD
 - `growisofs -dvd-compat -Z /dev/sr0=<filename>.iso` para quemar/grabar la imagen `.iso` en el DVD
-
+- `sudo cd-info --cdrom-device=/dev/sr0` para ver la información de un disco
+- `cdparanoia -d /dev/sr0 -B 1-13` para extraer los archivos de un disco, en este caso específico son 13 pistas de audio
+- `cdrdao read-cd --device /dev/sr0 --datafile filename.bin filename.toc` para extraer la imagen de un disco de audio
