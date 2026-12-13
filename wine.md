@@ -31,7 +31,8 @@ a `~/.bashrc` o `~/.zshrc`
 
 - `winetricks list-download` para listar todos los paquetes disponibles para instalacion
 - `winetricks apps list` para listar todas las aplicaciones disponibles para descargar
-- `winetricks dotnet45` para instalar _**.NET**_
-- `winetricks cmd` para instalar _**cmd**_ y ejectutar con `wine cmd`
-- `winetricks npp` para instalar _**Notepad++**_
-- Instalar [wine-mono](https://github.com/wine-mono/wine-mono) e instalar con `wine msiexec /i <filename>.msi` o ejecutando `wine uninstaller`, seleccionando instalar y el archivo de _**wine-mono**_
+- `winetricks dotnet45` para instalar ***.NET***
+- `winetricks cmd` para instalar ***cmd*** y ejectutar con `wine cmd`
+- `winetricks npp` para instalar ***Notepad++***
+- `wine uninstaller` para gestionar los paquetes de wine
+- Instalar [wine-mono](https://github.com/wine-mono/wine-mono) e instalar con `wine msiexec /i <filename>.msi` o ejecutando `wine uninstaller`, seleccionando instalar y el archivo de ***wine-mono***
