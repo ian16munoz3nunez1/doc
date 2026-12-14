@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ffd059cf50fb2bc0",
+        "id": "5bd3708fe47e4b9b",
         "type": "tabs",
         "children": [
           {
-            "id": "f3688066d961b973",
+            "id": "85f6a86272c9390a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Alpine.md",
+                "file": "Android.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Alpine"
+              "title": "Android"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "alpine",
+                "query": "ranger",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Marcadores"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -162,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Qemu.md",
+                "file": "Android.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,15 +190,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "288e7cf57c4c862f",
+  "active": "85f6a86272c9390a",
   "lastOpenFiles": [
-    "git.md",
-    "Docker.md",
+    "adb.md",
+    "Android.md",
+    "3D printing.md",
+    "ranger.md",
     "shell.md",
-    "Qemu.md",
-    "IA.md",
-    "Alpine.md",
+    "Docker.md",
     "Jenkins.md",
+    "Qemu.md",
+    "arduino.md",
+    "Alpine.md",
+    "git.md",
+    "IA.md",
     "Windows.md",
     "rdp.md",
     "Debian.md",
@@ -211,7 +215,6 @@
     "readme.md",
     "tmux.md",
     "ftp.md",
-    "3D printing.md",
     "files/atmega328.pdf",
     "files/arduinoUno.pdf",
     "files/pic18f4550.pdf",
@@ -234,10 +237,6 @@
     "files/tip122.jpg",
     "Cálculo.md",
     "LVM.md",
-    "Kate.md",
-    "KDE Connect.md",
-    "esp32.md",
-    "arduino.md",
-    "python.md"
+    "Kate.md"
   ]
 }
