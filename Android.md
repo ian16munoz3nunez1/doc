@@ -174,6 +174,8 @@ sudo apt-get install openjdk-21-jdk
 sudo apt-get install openjdk-25-jdk
 ```
 
+Para cambiar la versión de `java` se puede configurar la variable `$JAVA_HOME` o usando el comando `update-java-alternatives`
+
 
 ## Descarga de `gradle`
 
@@ -200,6 +202,18 @@ sudo apt-get install google-android-cmdline-tools-19.0-installer
 ```
 
 Este paquete contiene `sdkmanager` con el que se descarga el nivel de API que se necesita para la aplicación de ***Android***
+
+Para instalar paquetes con `sdkmanager` se usa el siguiente comando para activar licencias
+
+```bash
+sdkmanager --license
+```
+
+Para instalar el nivel de API 33 se ejecuta
+
+```bash
+sdkmanager "platforms;android-33"
+```
 
 
 ## Compilando la aplicación
