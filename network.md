@@ -25,6 +25,15 @@
 - `sudo ifconfig <iface> up` para levantar una interfaz de red.
 
 
+# Creando una interfaz `tuntap`
+
+```bash
+sudo ip tuntap add dev my-tap mode tap user "$(id -un)"
+sudo ip link set dev my-tap master <existing network>
+sudo ip link set dev my-tap up
+```
+
+
 # Configuración de direcciones de interfaces
 
 - `sudo ip addr add <ip_address>/<netmask> broadcast <broadcast> scope global noprefixroute dev <iface>` para agregar una ip a una interfaz de red.
