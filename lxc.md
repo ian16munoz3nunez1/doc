@@ -39,3 +39,9 @@ Para ejecutar un comando dentro del contenedor
 ```
 sudo lxc-attach -n ubuntu -- ls
 ```
+
+Para compartir la red del host con un contenedor
+
+```
+sudo lxc-start -n <container_name> --share-net 1
+```

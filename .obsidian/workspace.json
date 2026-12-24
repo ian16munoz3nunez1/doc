@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Android.md",
+                "file": "readme.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Android"
+              "title": "readme"
             }
           }
         ]
@@ -55,7 +58,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ranger",
+                "query": "lxc",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -161,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Android.md",
+                "file": "hacking.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,24 +195,27 @@
   },
   "active": "85f6a86272c9390a",
   "lastOpenFiles": [
-    "adb.md",
-    "Android.md",
-    "3D printing.md",
-    "ranger.md",
     "shell.md",
+    "Android.md",
+    "hacking.md",
+    "network.md",
+    "lxc.md",
+    "Qemu.md",
+    "ssh.md",
+    "ranger.md",
+    "git.md",
+    "adb.md",
+    "3D printing.md",
     "Docker.md",
     "Jenkins.md",
-    "Qemu.md",
     "arduino.md",
     "Alpine.md",
-    "git.md",
     "IA.md",
     "Windows.md",
     "rdp.md",
     "Debian.md",
     "wine.md",
     "samba.md",
-    "ssh.md",
     "media.md",
     "mysql.md",
     "readme.md",
@@ -234,9 +240,6 @@
     "files/esp32-38pins.png",
     "files/LM7805.jpg",
     "files/1088AS-8x8-LED-Display-Pinout.jpg",
-    "files/tip122.jpg",
-    "Cálculo.md",
-    "LVM.md",
-    "Kate.md"
+    "files/tip122.jpg"
   ]
 }
