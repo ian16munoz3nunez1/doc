@@ -6,3 +6,25 @@
 - `ampy --port /dev/ttyUSB* ls` para listar los archivos dentro de la esp32.
 - `picocom /dev/ttyUSB* -b 115200` para crear una conexión serial con la esp32.
 - `picocom /dev/ttyUSB* -b 115200 --lower-dtr --lower-rts` para crear una conexión serial con la esp32cam.
+
+
+# Conexión serial desde terminal
+
+```bash
+picocom -b 115200 --omap crlf /dev/ttyUSB0
+```
+
+
+# Pinout de esp32 de 30 pines
+
+![](files/esp32-30pins.webp)
+
+
+# Pinout de esp32 de 38 pines
+
+![](files/esp32-38pins.png)
+
+
+# Documentación sobre esp32
+
+![](files/esp32.pdf)
