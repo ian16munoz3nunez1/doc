@@ -24,3 +24,10 @@ arduino --board espressif:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,Partiti
 
 - Librería de servo motor para _**Arduino**_ [Servo](https://github.com/arduino-libraries/Servo)
 - Librería de servo motor para _**esp32**_ [ESP32Servo](https://github.com/jkb-git/ESP32Servo)
+
+
+# Conexión serial desde terminal
+
+```bash
+picocom -b 9600 --omap crlf /dev/ttyACM0
+```
